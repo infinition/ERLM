@@ -1,3 +1,7 @@
+<p align="center">
+  <img src=".github/ERLM.png" alt="ERLM icon" width="128">
+</p>
+
 # ERLM (Episodic Retrieval Language Model)
 
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white) [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/infinition)
